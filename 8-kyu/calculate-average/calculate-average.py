@@ -1,11 +1,2 @@
 def find_average(numbers):
-    
-    if not numbers:
-        return 0
-​
-    total = 0 
-    for num in numbers:
-        total += num
-    
-    avg = total / len(numbers)
-    return avg
+    return sum(numbers) / len(numbers) if numbers else 0
